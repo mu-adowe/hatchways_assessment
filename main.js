@@ -13,6 +13,8 @@ app.get("/api/ping", (_, res) => {
   res.status(200).send({ success: true });
 });
 
-app.listen(port, () => {
+const server = app.listen(port, () => {
   console.log(`hatchways app listening on port ${port}`);
 });
+
+module.exports = server
