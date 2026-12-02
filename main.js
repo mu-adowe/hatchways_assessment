@@ -14,5 +14,5 @@ app.get("/api/ping", (_, res) => {
 });
 
 app.listen(port, () => {
-  console.log(`Example app listening on port ${port}`);
+  console.log(`hatchways app listening on port ${port}`);
 });
